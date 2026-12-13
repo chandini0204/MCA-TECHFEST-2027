@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('prizeEvents');el.innerHTML=TECHFEST_EVENTS.filter(e=>e.prize).map(e=>`<div class="card"><span class="tag">${e.category}</span><h3>${e.short}</h3><p class="muted">Prize details to be announced.</p></div>`).join('')});

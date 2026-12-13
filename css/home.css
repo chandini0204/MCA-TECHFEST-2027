@@ -1,0 +1,219 @@
+/* =================================
+   MCA TECHFEST 2027 - HOME PAGE CSS
+================================= */
+
+/* Navigation Bar */
+
+header {
+    width: 100%;
+    background: rgba(8, 13, 28, 0.95);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    min-height: 75px;
+    padding: 15px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.navbar h2 {
+    font-size: 21px;
+    white-space: nowrap;
+}
+
+.navbar h2 span {
+    color: var(--cyan);
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.navbar ul a {
+    color: var(--muted);
+    transition: 0.3s;
+}
+
+.navbar ul a:hover {
+    color: var(--cyan);
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(57, 123, 255, 0.20),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(139, 92, 246, 0.18),
+            transparent 35%
+        ),
+        var(--background);
+}
+
+.tagline {
+    color: var(--cyan);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    background: linear-gradient(
+        90deg,
+        var(--cyan),
+        #8b5cf6
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.description {
+    max-width: 650px;
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+/* Events Section */
+
+.events {
+    text-align: center;
+    background: #0c1427;
+}
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.event-card {
+    padding: 30px 22px;
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    transition: 0.3s ease;
+    text-align: left;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(57, 123, 255, 0.15);
+}
+
+.event-card h3 {
+    color: var(--cyan);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.event-card p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.event-card a {
+    color: #8b9dff;
+    font-weight: bold;
+}
+
+.event-card a:hover {
+    color: var(--cyan);
+}
+
+/* About Section */
+
+.about {
+    text-align: center;
+    background: var(--background);
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: var(--muted);
+}
+
+/* Contact Section */
+
+.contact {
+    text-align: center;
+    background: #0c1427;
+}
+
+.contact p {
+    color: var(--muted);
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 900px) {
+
+    .event-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px 5%;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 6%;
+    }
+
+    .hero h3 {
+        font-size: 18px;
+    }
+
+    .event-container {
+        grid-template-columns: 1fr;
+    }
+
+}
